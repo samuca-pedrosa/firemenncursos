@@ -136,7 +136,7 @@ export default function HomePage() {
                     <Users className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <CardTitle className="text-2xl font-bold text-white">Bombeiro Aprendiz e Juvenil</CardTitle>
+                    <CardTitle className="text-2xl font-bold text-white">Bombeiro Juvenil e Infantil</CardTitle>
                     <p className="text-white/90 text-sm font-medium">De 6 a 17 anos</p>
                   </div>
                 </div>
